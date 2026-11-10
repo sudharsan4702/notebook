@@ -144,6 +144,20 @@ declare module 'astro:content' {
 
 	type ContentEntryMap = {
 		"entries": {
+"ai-and-emotion.md": {
+	id: "ai-and-emotion.md";
+  slug: "ai-and-emotion";
+  body: string;
+  collection: "entries";
+  data: InferEntrySchema<"entries">
+} & { render(): Render[".md"] };
+"it-hurts.md": {
+	id: "it-hurts.md";
+  slug: "it-hurts";
+  body: string;
+  collection: "entries";
+  data: InferEntrySchema<"entries">
+} & { render(): Render[".md"] };
 "why-this-notebook.md": {
 	id: "why-this-notebook.md";
   slug: "why-this-notebook";
